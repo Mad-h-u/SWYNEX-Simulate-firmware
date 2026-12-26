@@ -1,0 +1,4 @@
+$ python simulator.py tests/inputs/synthetic_missing.csv -o tests/evidence/T04.csv
+SYN-1 voltage     value=     threshold=60   FAULT  READ_REJECTED missing value
+TOTAL=1 NORMAL=0 ALARM=0 FAULT=1
+exit code: 1

@@ -1,0 +1,3 @@
+$ python simulator.py tests/inputs/synthetic_empty.csv -o tests/evidence/T02.csv
+ERROR: no data rows
+exit code: 2

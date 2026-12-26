@@ -1,0 +1,27 @@
+$ python simulator.py data/practice-data.csv -o output/results.csv
+SAMPLE-0001 voltage     value=42   threshold=60   NORMAL
+SAMPLE-0002 current     value=14   threshold=57   NORMAL
+SAMPLE-0003 temperature value=71   threshold=56   ALARM  ALARM_ON
+SAMPLE-0004 voltage     value=87   threshold=48   ALARM  ALARM_ON
+SAMPLE-0005 temperature value=17   threshold=48   NORMAL ALARM_CLEAR
+SAMPLE-0006 temperature value=25   threshold=57   NORMAL
+SAMPLE-0007 temperature value=82   threshold=59   ALARM  ALARM_ON
+SAMPLE-0008 current     value=59   threshold=42   ALARM  ALARM_ON
+SAMPLE-0009 voltage     value=73   threshold=50   ALARM
+SAMPLE-0010 current     value=22   threshold=40   NORMAL ALARM_CLEAR
+SAMPLE-0011 voltage     value=36   threshold=51   NORMAL ALARM_CLEAR
+SAMPLE-0012 voltage     value=74   threshold=57   ALARM  ALARM_ON
+SAMPLE-0013 current     value=9    threshold=57   NORMAL
+SAMPLE-0014 voltage     value=56   threshold=51   ALARM
+SAMPLE-0015 temperature value=73   threshold=40   ALARM
+SAMPLE-0016 voltage     value=19   threshold=54   NORMAL ALARM_CLEAR
+SAMPLE-0017 temperature value=6    threshold=41   NORMAL ALARM_CLEAR
+SAMPLE-0018 current     value=72   threshold=51   ALARM  ALARM_ON
+SAMPLE-0019 temperature value=54   threshold=53   ALARM  ALARM_ON
+SAMPLE-0020 voltage     value=26   threshold=52   NORMAL
+SAMPLE-0021 temperature value=92   threshold=52   ALARM
+SAMPLE-0022 current     value=35   threshold=50   NORMAL ALARM_CLEAR
+SAMPLE-0023 current     value=52   threshold=41   ALARM  ALARM_ON
+SAMPLE-0024 temperature value=85   threshold=52   ALARM
+TOTAL=24 NORMAL=11 ALARM=13 FAULT=0
+exit code: 0

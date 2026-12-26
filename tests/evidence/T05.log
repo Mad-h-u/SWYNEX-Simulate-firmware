@@ -1,0 +1,4 @@
+$ python simulator.py tests/inputs/synthetic_equal.csv -o tests/evidence/T05.csv
+SYN-3 voltage     value=60   threshold=60   NORMAL
+TOTAL=1 NORMAL=1 ALARM=0 FAULT=0
+exit code: 0

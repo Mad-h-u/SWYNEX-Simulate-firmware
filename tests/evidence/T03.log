@@ -1,0 +1,4 @@
+$ python simulator.py tests/inputs/synthetic_range.csv -o tests/evidence/T03.csv
+SYN-2 voltage     value=150  threshold=60   FAULT  READ_REJECTED value outside 0-100
+TOTAL=1 NORMAL=0 ALARM=0 FAULT=1
+exit code: 1

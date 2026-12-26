@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0; TOTAL=24 NORMAL=11 ALARM=13 FAULT=0,exit 0; TOTAL=24 NORMAL=11 ALARM=13 FAULT=0,PASS,tests/evidence/T01.log
+T02,Empty input,exit 2; no data rows,exit 2; ERROR: no data rows,PASS,tests/evidence/T02.log
+T03,Constraint violation (value 150),exit 1; value outside 0-100,exit 1; SYN-2 voltage     value=150  threshold=60   FAULT  READ_REJECTED value outside 0-100,PASS,tests/evidence/T03.log
+T04,Missing value,exit 1; missing value,exit 1; SYN-1 voltage     value=     threshold=60   FAULT  READ_REJECTED missing value,PASS,tests/evidence/T04.log
+T05,Boundary: value equals threshold,exit 0; NORMAL=1 ALARM=0 FAULT=0,exit 0; TOTAL=1 NORMAL=1 ALARM=0 FAULT=0,PASS,tests/evidence/T05.log
